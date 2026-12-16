@@ -11,5 +11,5 @@ I'm learning Python by building small programs. This repo holds what I write alo
 
 Make sure Python 3 is installed, then run:
 
-    python3 bill_calculator.py  for bill_calculator.py
-    python3 atm.py for atm.py
+    python3 bill_calculator.py
+    python3 atm.py 
