@@ -10,6 +10,7 @@ I'm learning Python by building small programs. This repo holds what I write alo
 - `contact_book.py`: contact book using two parallel lists. Add, search, update, delete, and list contacts, with case-insensitive names and 10-digit phone validation.
 - `students_records.py`: student record system using a dictionary (name to marks). Add, search, update, delete, show all with grades, and find the class topper.
 - `birthday.py`: age and days until your next birthday using datetime.
+- `safe_calculator.py`: calculator with error handling using raise.
 
 ## Running a program
 
@@ -21,3 +22,4 @@ Make sure Python 3 is installed, then run:
     python3 contact_book.py
     python3 students_records.py
     python3 birthday.py
+    python3 safe_calculator.py
