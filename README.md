@@ -11,6 +11,7 @@ I'm learning Python by building small programs. This repo holds what I write alo
 - `students_records.py`: student record system using a dictionary (name to marks). Add, search, update, delete, show all with grades, and find the class topper.
 - `birthday.py`: age and days until your next birthday using datetime.
 - `safe_calculator.py`: calculator with error handling using raise.
+- `validator.py`: checks phone, username and email formats using regular expressions.
 
 ## Running a program
 
@@ -23,3 +24,4 @@ Make sure Python 3 is installed, then run:
     python3 students_records.py
     python3 birthday.py
     python3 safe_calculator.py
+    python3 validator.py
